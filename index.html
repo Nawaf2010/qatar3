@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qatar History Through Perspectives</title>
+
+<style>
+:root{
+--primary:#8A1538;
+--secondary:#5e0f26;
+--bg:#f4f4f4;
+--card:#ffffff;
+--text:#222;
+}
+
+body.dark{
+--bg:#121212;
+--card:#1e1e1e;
+--text:#f4f4f4;
+}
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:var(--bg);
+color:var(--text);
+transition:0.3s;
+}
+
+header{
+background:linear-gradient(135deg,#8A1538,#5e0f26);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+background:var(--secondary);
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:10px 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.toggle{
+position:absolute;
+top:15px;
+right:15px;
+background:white;
+color:#8A1538;
+padding:8px 12px;
+border-radius:20px;
+cursor:pointer;
+font-weight:bold;
+}
+
+section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+h2{
+color:var(--primary);
+text-align:center;
+}
+
+.card{
+background:var(--card);
+padding:30px;
+border-radius:15px;
+margin:25px 0;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+line-height:1.7;
+}
+
+.quiz button,
+.home-btn,
+.reset-btn{
+margin:5px;
+padding:10px 15px;
+border:none;
+border-radius:6px;
+background:var(--primary);
+color:white;
+cursor:pointer;
+}
+
+.quiz button:hover,
+.home-btn:hover,
+.reset-btn:hover{
+background:var(--secondary);
+}
+
+.memoryCard{
+background:var(--primary);
+color:white;
+padding:20px;
+border-radius:10px;
+cursor:pointer;
+text-align:center;
+font-weight:bold;
+min-height:80px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.memoryCard:hover{
+background:var(--secondary);
+}
+
+footer{
+background:var(--primary);
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="toggleMode()">Dark or Light</div>
+
+<header id="home">
+<h1>Qatar History Through Different Perspectives</h1>
+<p>Understanding major historical events through Qatari and foreign viewpoints.</p>
+</header>
+
+<nav>
+<a href="#pearls">Pearl Era</a>
+<a href="#oil">Oil</a>
+<a href="#independence">Independence</a>
+<a href="#aljazeera">Al Jazeera</a>
+<a href="#worldcup">World Cup</a>
+<a href="#game">Mini Game</a>
+</nav>
+
+<section>
+<h2>About This Website:</h2>
+<div class="card">
+<p>This website explores major historical events in Qatar by comparing two perspectives: a Qatari perspective and a foreign perspective. Each event demonstrates how identity, culture, politics and global influence shape historical interpretation. By analyzing both positive and critical viewpoints, we can better understand how Qatar developed into the modern state it is today.</p>
+</div>
+</section>
+
+<section id="pearls">
+<h2>Pearl Diving Era:</h2>
+<div class="card">
+<p><b>Qatari Perspective:</b> Pearl diving was the foundation of the early Qatari economy and required extreme endurance and courage. Although it was physically exhausting and dangerous, it built strong community bonds and reinforced cultural traditions that still exist today. This period represents sacrifice, resilience and the identity of coastal Qatari society.</p>
+<p><b>Foreigner Perspective:</b> Foreign merchants viewed Qatar as part of a profitable Gulf trade network driven by high international demand for pearls. Many traders focused primarily on commercial value and economic gain rather than the hardship faced by divers. From an external viewpoint, the region was economically significant but often misunderstood culturally.</p>
+</div>
+
+<div class="card quiz">
+<h3>Quiz: What ended the pearl diving era.</h3>
+<button onclick="quiz(this,'correct')">Oil discovery</button>
+<button onclick="quiz(this,'wrong')">Independence</button>
+<button onclick="quiz(this,'wrong')">World Cup</button>
+<p class="feedback"></p>
+</div>
+
+<button class="home-btn" onclick="location.href='#home'">Return to Home</button>
+</section>
+
+<section id="oil">
+<h2>Oil Discovery:</h2>
+<div class="card">
+<p><b>Qatari Perspective:</b> The discovery of oil in the twentieth century transformed Qatar socially and economically. Revenue from oil allowed investment in education, healthcare, infrastructure and housing. This shift marked the beginning of Qatar’s rapid modernization and long term national development.</p>
+<p><b>Foreigner Perspective:</b> International companies recognized Qatar as a valuable investment opportunity and expanded operations in the region. Many foreign workers migrated to participate in economic growth, creating a diverse population. However some observers expressed concern that rapid modernization might reduce traditional lifestyles.</p>
+</div>
+
+<div class="card quiz">
+<h3>Quiz: Where was the first oil field discovered.</h3>
+<button onclick="quiz(this,'wrong')">Doha</button>
+<button onclick="quiz(this,'correct')">Dukhan</button>
+<button onclick="quiz(this,'wrong')">Lusail</button>
+<p class="feedback"></p>
+</div>
+
+<button class="home-btn" onclick="location.href='#home'">Return to Home</button>
+</section>
+
+<section id="independence">
+<h2>Independence 1971:</h2>
+<div class="card">
+<p><b>Qatari Perspective:</b> Independence strengthened national identity and allowed Qatar full control over its political direction. The country gained authority over economic planning and international diplomacy. This milestone reinforced sovereignty and long term national confidence.</p>
+<p><b>Foreigner Perspective:</b> Some international analysts questioned whether a small state could compete globally after independence. Despite these doubts, Qatar quickly expanded its global partnerships and economic influence. From an outside view, the country’s rapid success challenged earlier skepticism.</p>
+</div>
+
+<div class="card quiz">
+<h3>Quiz: In which year did Qatar gain independence.</h3>
+<button onclick="quiz(this,'wrong')">1968</button>
+<button onclick="quiz(this,'correct')">1971</button>
+<button onclick="quiz(this,'wrong')">1985</button>
+<p class="feedback"></p>
+</div>
+
+<button class="home-btn" onclick="location.href='#home'">Return to Home</button>
+</section>
+
+<section id="aljazeera">
+<h2>Al Jazeera Launch:</h2>
+<div class="card">
+<p><b>Qatari Perspective:</b> The launch of Al Jazeera positioned Qatar as an influential global media voice. It expanded diplomatic visibility and increased international awareness of regional issues. The network symbolized ambition and soft power influence.</p>
+<p><b>Foreigner Perspective:</b> Many praised the network for promoting press discussion in the region. Others criticized it for controversial coverage that sometimes caused political tension. International reactions varied depending on political interests and regional conflicts.</p>
+</div>
+
+<div class="card quiz">
+<h3>Quiz: When was Al Jazeera launched.</h3>
+<button onclick="quiz(this,'correct')">1996</button>
+<button onclick="quiz(this,'wrong')">2005</button>
+<button onclick="quiz(this,'wrong')">2012</button>
+<p class="feedback"></p>
+</div>
+
+<button class="home-btn" onclick="location.href='#home'">Return to Home</button>
+</section>
+
+<section id="worldcup">
+<h2>World Cup 2022:</h2>
+<div class="card">
+<p><b>Qatari Perspective:</b> Hosting the first Middle Eastern World Cup demonstrated infrastructure capability and national ambition. The event showcased cultural heritage, hospitality and global cooperation. For many citizens it represented pride and international recognition.</p>
+<p><b>Foreigner Perspective:</b> Many visitors praised the compact stadium design and technological innovation. However critics questioned climate conditions, cultural regulations and the country’s size. International debate highlighted how global events can create both admiration and criticism.</p>
+</div>
+
+<div class="card quiz">
+<h3>Quiz: Which stadium hosted the final.</h3>
+<button onclick="quiz(this,'correct')">Lusail</button>
+<button onclick="quiz(this,'wrong')">974</button>
+<button onclick="quiz(this,'wrong')">Al Bayt</button>
+<p class="feedback"></p>
+</div>
+
+<button class="home-btn" onclick="location.href='#home'">Return to Home</button>
+</section>
+
+<section id="game">
+<h2>Mini Game: Qatar History Memory Match</h2>
+<div class="card">
+<p>Match each historical event with its correct description. Complete all matches with the fewest attempts possible.</p>
+<p>Attempts: <span id="attempts">0</span></p>
+<button class="reset-btn" onclick="resetGame()">Reset Game</button>
+<div id="memoryBoard" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px;"></div>
+</div>
+<button class="home-btn" onclick="location.href='#home'">Return to Home</button>
+</section>
+
+<footer>
+Personal Project: Qatar History Website
+</footer>
+
+<script>
+function toggleMode(){
+document.body.classList.toggle("dark");
+}
+
+function quiz(button,type){
+let feedback=button.parentElement.querySelector(".feedback");
+if(type==="correct"){
+feedback.innerHTML="Correct";
+feedback.style.color="green";
+}else{
+feedback.innerHTML="Incorrect";
+feedback.style.color="red";
+}
+}
+
+let attempts=0;
+let firstCard=null;
+let lockBoard=false;
+let cards=[];
+
+const cardsData=[
+{ name:"Pearl Era", pair:"Pre oil economy based on diving" },
+{ name:"Oil Discovery", pair:"Economic transformation in 1940s" },
+{ name:"Independence 1971", pair:"Sovereign state formation" },
+{ name:"Al Jazeera", pair:"Global media influence launched 1996" },
+{ name:"World Cup 2022", pair:"First Middle Eastern tournament" }
+];
+
+function shuffle(array){
+for(let i=array.length-1;i>0;i--){
+let j=Math.floor(Math.random()*(i+1));
+[array[i],array[j]]=[array[j],array[i]];
+}
+}
+
+function setupCards(){
+cards=[];
+cardsData.forEach(item=>{
+cards.push({text:item.name,id:item.name});
+cards.push({text:item.pair,id:item.name});
+});
+shuffle(cards);
+}
+
+function createBoard(){
+const board=document.getElementById("memoryBoard");
+board.innerHTML="";
+cards.forEach(card=>{
+let div=document.createElement("div");
+div.className="memoryCard";
+div.dataset.id=card.id;
+div.dataset.text=card.text;
+div.innerHTML="Click";
+div.onclick=flipCard;
+board.appendChild(div);
+});
+}
+
+function flipCard(){
+if(lockBoard) return;
+this.innerHTML=this.dataset.text;
+
+if(!firstCard){
+firstCard=this;
+return;
+}
+
+attempts++;
+document.getElementById("attempts").innerHTML=attempts;
+
+if(firstCard.dataset.id===this.dataset.id && firstCard!==this){
+firstCard.onclick=null;
+this.onclick=null;
+firstCard=null;
+checkWin();
+}else{
+lockBoard=true;
+setTimeout(()=>{
+firstCard.innerHTML="Click";
+this.innerHTML="Click";
+firstCard=null;
+lockBoard=false;
+},800);
+}
+}
+
+function checkWin(){
+if(document.querySelectorAll(".memoryCard[onclick]").length===0){
+alert("Congratulations. You completed the game in "+attempts+" attempts.");
+}
+}
+
+function resetGame(){
+attempts=0;
+document.getElementById("attempts").innerHTML=attempts;
+firstCard=null;
+lockBoard=false;
+setupCards();
+createBoard();
+}
+
+setupCards();
+createBoard();
+</script>
+
+</body>
+</html>
